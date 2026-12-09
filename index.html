@@ -3,23 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>snailhouseNdevelop</title>
+<title>snailhouseNdevelop · 달팽이집개발</title>
+<meta name="description" content="달팽이집개발 · 1인 개발 모바일 게임 · Indie mobile games">
+<link rel="icon" href="assets/logo.webp">
 <style>
-body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.7;color:#2f2a24;background:#fffaf0}
-h1{font-size:24px;color:#3d5c7a}h2{font-size:18px;margin-top:28px;color:#3d5c7a}a{color:#3d5c7a}
+:root{--ink:#3a2e24;--sub:#7a6a58;--brand:#3d5c7a;--card:#fff;--line:#eadcc4;--bg:#fff8ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--brand)}
+.hero{height:320px;background:#9bd06a url(assets/header.webp) center 45%/cover no-repeat}
+.brand{position:relative;max-width:880px;margin:-46px auto 0;padding:12px 18px;background:#fff;border:2px solid var(--line);border-radius:20px;display:flex;align-items:center;gap:14px;box-shadow:0 6px 18px rgba(60,40,20,.12)}
+.logo{width:72px;height:72px;border-radius:50%;flex:none;box-shadow:0 2px 8px rgba(60,40,20,.2)}
+.brand h1{margin:0;font-size:26px;line-height:1.15;color:#3a2e24}
+.brand p{margin:3px 0 0;color:var(--sub);font-size:14px}
+main{max-width:920px;margin:0 auto;padding:8px 20px 40px}
+h2.sec{font-size:17px;color:var(--brand);margin:22px 2px 10px;display:flex;align-items:center;gap:8px}
+h2.sec::after{content:"";flex:1;height:2px;background:var(--line);border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.game{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 3px 0 #efe2cc}
+.top{display:flex;gap:12px;align-items:center}
+.top img{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 2px 6px rgba(60,40,20,.18)}
+.top h3{margin:0;font-size:16.5px;line-height:1.3}
+.top .en{display:block;font-size:12.5px;color:var(--sub);font-weight:normal;margin-top:2px}
+.badge{display:inline-block;white-space:nowrap;font-size:11.5px;font-weight:bold;padding:1px 8px;border-radius:99px;margin-top:5px}
+.badge.live{background:#e3f4d8;color:#3f7a2c}.badge.soon{background:#fff0cc;color:#9a6a10}
+.play{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:#2f2a24;color:#fff;text-decoration:none;font-size:13px;font-weight:bold;padding:6px 12px;border-radius:10px}
+.play:hover{background:#4a4038}
+.docs{border-top:1px dashed var(--line);padding-top:8px;font-size:13px;display:grid;grid-template-columns:auto 1fr;gap:3px 10px}
+.docs b{color:var(--sub);font-weight:normal;white-space:nowrap}
+.docs span a{margin-right:8px;white-space:nowrap}
+footer{max-width:920px;margin:0 auto;padding:18px 20px 40px;font-size:12.5px;color:var(--sub);border-top:2px solid var(--line)}
+@media (max-width:940px){.brand{margin:-40px 14px 0}}
+@media (max-width:520px){.hero{height:200px}.brand h1{font-size:21px}.brand p{font-size:13px}.logo{width:56px;height:56px}main{padding:4px 14px 32px}}
 </style>
 </head>
 <body>
-<h1>snailhouseNdevelop</h1>
-<p>달팽이집개발 · 1인 개발 모바일 게임 · Indie mobile games</p>
-<h2>출동! 시설관리인 · Facility Engineer</h2>
-<p><a href="facility-engineer/privacy/">개인정보처리방침</a> · <a href="facility-engineer/privacy/en.html">Privacy Policy</a><br><a href="facility-engineer/delete-data/">데이터 삭제 안내</a> · <a href="facility-engineer/delete-data/en.html">Data Deletion</a><br><a href="facility-engineer/terms/">이용약관</a> · <a href="facility-engineer/terms/en.html">Terms of Service</a></p>
-<h2>어부가 된 고양이 : 고양이 어부 타이쿤</h2>
-<p><a href="fisher-cat/privacy/">개인정보처리방침</a> · <a href="fisher-cat/privacy/en.html">Privacy Policy</a><br><a href="fisher-cat/delete-data/">데이터 삭제 안내</a> · <a href="fisher-cat/delete-data/en.html">Data Deletion</a><br><a href="fisher-cat/terms/">이용약관</a> · <a href="fisher-cat/terms/en.html">Terms of Service</a></p>
-<h2>배달기사 키우기 · Courier to CEO: Idle Tycoon</h2>
-<p><a href="https://play.google.com/store/apps/details?id=com.snailhousendevelop.couriertoceo">Google Play</a><br><a href="privacy/">개인정보처리방침 · Privacy Policy · プライバシーポリシー</a></p>
-<h2>떡의 신: 떡방앗간 키우기 · God of Rice Cakes: Clicker · 餅の神</h2>
-<p><a href="ricecakegod/privacy.html">개인정보처리방침</a> · <a href="ricecakegod/en/privacy.html">Privacy Policy</a> · <a href="ricecakegod/ja/privacy.html">プライバシーポリシー</a><br><a href="ricecakegod/delete.html">데이터 삭제 안내</a> · <a href="ricecakegod/en/delete.html">Data Deletion</a> · <a href="ricecakegod/ja/delete.html">データ削除</a><br><a href="ricecakegod/terms.html">이용약관</a> · <a href="ricecakegod/en/terms.html">Terms of Service</a> · <a href="ricecakegod/ja/terms.html">利用規約</a></p>
-<p style="margin-top:40px;font-size:13px;color:#7a6e5e">상호: 달팽이집개발 · 사업자등록번호: 746-09-03163 · 통신판매업 신고번호: 제2026-광주남구-0390호<br>문의: <a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a></p>
+<header class="hero" role="img" aria-label="달팽이집"></header>
+<div class="brand">
+  <img class="logo" src="assets/logo.webp" alt="달팽이집개발 로고">
+  <div><h1>snailhouseNdevelop</h1><p>달팽이집개발 · 1인 개발 모바일 게임<br>Indie mobile games</p></div>
+</div>
+
+<main>
+<h2 class="sec">게임 · Games</h2>
+<div class="grid">
+
+<section class="game">
+  <div class="top"><img src="assets/icon_courier.webp" alt=""><div><h3>배달기사 키우기<span class="en">Courier to CEO: Idle Tycoon</span></h3><span class="badge live">출시 · Live</span></div></div>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.snailhousendevelop.couriertoceo">▶ Google Play</a>
+  <div class="docs"><b>개인정보</b><span><a href="privacy/">한국어 · English · 日本語</a></span></div>
+</section>
+<section class="game">
+  <div class="top"><img src="assets/icon_facility.webp" alt=""><div><h3>출동! 시설관리인<span class="en">Facility Engineer</span></h3><span class="badge live">출시 · Live</span></div></div>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.snailhouse.facilityengineer">▶ Google Play</a>
+  <div class="docs">
+    <b>개인정보</b><span><a href="facility-engineer/privacy/">한국어</a><a href="facility-engineer/privacy/en.html">English</a></span>
+    <b>데이터 삭제</b><span><a href="facility-engineer/delete-data/">한국어</a><a href="facility-engineer/delete-data/en.html">English</a></span>
+    <b>이용약관</b><span><a href="facility-engineer/terms/">한국어</a><a href="facility-engineer/terms/en.html">English</a></span>
+  </div>
+</section>
+
+<section class="game">
+  <div class="top"><img src="assets/icon_ricecake.webp" alt=""><div><h3>떡의 신: 떡방앗간 키우기<span class="en">God of Rice Cakes: Clicker · 餅の神</span></h3></div></div>
+  <div class="docs">
+    <b>개인정보</b><span><a href="ricecakegod/privacy.html">한국어</a><a href="ricecakegod/en/privacy.html">English</a><a href="ricecakegod/ja/privacy.html">日本語</a></span>
+    <b>데이터 삭제</b><span><a href="ricecakegod/delete.html">한국어</a><a href="ricecakegod/en/delete.html">English</a><a href="ricecakegod/ja/delete.html">日本語</a></span>
+    <b>이용약관</b><span><a href="ricecakegod/terms.html">한국어</a><a href="ricecakegod/en/terms.html">English</a><a href="ricecakegod/ja/terms.html">日本語</a></span>
+  </div>
+</section>
+
+<section class="game">
+  <div class="top"><img src="assets/icon_fishercat.webp" alt=""><div><h3>어부가 된 고양이<span class="en">고양이 어부 타이쿤</span></h3></div></div>
+  <div class="docs">
+    <b>개인정보</b><span><a href="fisher-cat/privacy/">한국어</a><a href="fisher-cat/privacy/en.html">English</a></span>
+    <b>데이터 삭제</b><span><a href="fisher-cat/delete-data/">한국어</a><a href="fisher-cat/delete-data/en.html">English</a></span>
+    <b>이용약관</b><span><a href="fisher-cat/terms/">한국어</a><a href="fisher-cat/terms/en.html">English</a></span>
+  </div>
+</section>
+
+
+<section class="game">
+  <div class="top"><img src="assets/icon_escaperoom.webp" alt=""><div><h3>방탈출 사장님<span class="en">Escape Room Boss</span></h3><span class="badge soon">출시 준비 중 · Coming soon</span></div></div>
+  <div class="docs">
+    <b>개인정보</b><span><a href="escape-room-boss/privacy/">한국어</a><a href="escape-room-boss/privacy/en.html">English</a></span>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+상호: 달팽이집개발 · 사업자등록번호: 746-09-03163 · 통신판매업 신고번호: 제2026-광주남구-0390호<br>
+문의 · Contact: <a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a>
+</footer>
 </body>
 </html>
