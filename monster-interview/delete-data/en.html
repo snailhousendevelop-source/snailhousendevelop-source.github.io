@@ -17,7 +17,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
 <h1>Monster Interviewer — Data Deletion</h1>
 <p class="meta">App: Monster Interviewer · Developer: snailhouseNdevelop (달팽이집개발)</p>
 
-<p>Monster Interviewer has no account sign-up. Your game progress is stored on your device and, if you sign in to Google Play Games, also backed up to your Google account storage. Quantities and purchase records of paid currency (Gems) and paid items are stored in a database we keep on Google Firebase (cloud) if you sign in to Play Games. You can delete your data or request deletion as follows.</p>
+<p>Monster Interviewer has no account sign-up. Your game progress is stored on your device and, if you sign in to Google Play Games, also backed up to your Google account storage. Quantities and purchase records of paid currency (Gems) and paid items are stored in a database we keep on Google Firebase (cloud) if you sign in to Play Games. If you use Weekly Ranked, your ranked records, such as scores and rankings, are stored there too. You can delete your data or request deletion as follows.</p>
 
 <h2>How to delete your data</h2>
 <div class="steps">
@@ -29,7 +29,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
   <li><b>Email a deletion request:</b> To ask us to delete other data, send the following to <b><a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a></b>.
     <ul>
       <li>Subject: Monster Interviewer data deletion request</li>
-      <li>Body: the data you want deleted (e.g., usage statistics, inquiry records, paid currency management data), your Support ID from the Game's settings (and, to delete paid currency management data, the Wallet ID shown with it), and an email address for our reply</li>
+      <li>Body: the data you want deleted (e.g., usage statistics, inquiry records, paid currency management data, Weekly Ranked data), your Support ID from the Game's settings (and, to delete paid currency management data or Weekly Ranked data, the Wallet ID shown with it), and an email address for our reply</li>
     </ul>
     We will reply with the result <b>within 10 days</b> of receiving your request.</li>
 </ol>
@@ -38,7 +38,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
 <h2>What is deleted and what is kept</h2>
 <table>
   <tr><th>Data</th><th>Deletion</th><th>Retention</th></tr>
-  <tr><td>Game progress (on device)</td><td>Deleted immediately when you uninstall</td><td>Stored only on your device (not on any server of ours)</td></tr>
+  <tr><td>Game progress (on device)</td><td>Deleted immediately when you uninstall</td><td>Stored only on your device (not on any server of ours; for paid currency and Weekly Ranked records, see below)</td></tr>
   <tr><td>Cloud Save (Play Games backup)</td><td>Delete anytime in the Game's settings</td><td>Until you delete it</td></tr>
   <tr><td>Usage statistics (Firebase Analytics: app instance ID, app usage, device information, approximate region)</td><td>Deleted on request (Support ID required)</td><td>Automatically deleted after 2 months</td></tr>
   <tr><td>Crash logs (Firebase Crashlytics)</td><td>Deleted automatically</td><td>90 days</td></tr>
@@ -47,6 +47,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
   <tr><td>Consumer complaint and dispute records</td><td>Kept as required by law, then deleted</td><td>3 years (same Act)</td></tr>
   <tr><td>Ad-related data (advertising ID, IP address, device information, etc. — processed by Google AdMob)</td><td>Delete or reset your advertising ID in device settings</td><td>According to Google's Privacy Policy</td></tr>
   <tr><td>Paid currency management data (Firebase: sign-in link, pseudonymous account value, Gem balance, paid item quantities, purchase and usage records)</td><td>Sign-in link deleted on request (Wallet ID required) · remaining paid currency and paid items cannot be restored after deletion</td><td>While you use the Game · purchase and usage records for 5 years (e-commerce law)</td></tr>
+  <tr><td>Weekly Ranked data (Firebase: pseudonymous account value, display tag, job rank, attempts, scores, rankings and rewards for each period, ad confirmation records)</td><td>Deleted on request (Wallet ID required) · also removed from the leaderboards and cannot be restored</td><td>1 year if no request (records for each period: from the end of that period; display tag, job rank, etc.: from your last use of Weekly Ranked)</td></tr>
 </table>
 
 <p class="meta">For details, see the <a href="../privacy/en.html">Monster Interviewer Privacy Policy</a>. · Contact: <a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a></p>
