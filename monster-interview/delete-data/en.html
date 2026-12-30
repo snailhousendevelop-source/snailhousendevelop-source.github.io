@@ -10,6 +10,24 @@ h1{font-size:24px;color:#3d5c7a;margin-bottom:4px}h2{font-size:18px;margin-top:2
 a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}td,th{border:1px solid #d8c8a8;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f6ecd8}
 .meta{color:#7a6a58;font-size:14px}.box{background:#fff3dc;border:1px solid #eadcc4;border-radius:8px;padding:12px 14px}.lang{font-size:14px;text-align:right}
 .home{font-size:13px;margin-top:40px;border-top:1px solid #eadcc4;padding-top:12px}
+  body { overflow-wrap: anywhere; }
+  @media (max-width: 660px) {
+    body { padding: 18px 14px 48px; }
+    .steps { padding: 12px; }
+    .steps ol { padding-left: 1.5em; }
+    table.details, .details tbody, .details tr, .details td { display: block; }
+    .details tr:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .details tr + tr { border: 1px solid #ddd3dc; border-radius: 8px; overflow: hidden; margin-bottom: 14px; }
+    .details td { padding: 8px 12px; border: 0; }
+    .details td:first-child { background: #f4eef2; font-weight: 700; }
+    .details td + td { border-top: 1px solid #ece6eb; }
+    .details td + td::before { display: block; color: #694465; font-size: 13px; font-weight: 700; }
+    .details td:nth-child(2)::before { content: var(--c2); }
+    .details td:nth-child(3)::before { content: var(--c3); }
+    .details td:nth-child(4)::before { content: var(--c4); }
+    .details td:nth-child(5)::before { content: var(--c5); }
+    .details td:nth-child(6)::before { content: var(--c6); }
+  }
 </style>
 </head>
 <body>
@@ -17,7 +35,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
 <h1>Monster Interviewer — Data Deletion</h1>
 <p class="meta">App: Monster Interviewer · Developer: snailhouseNdevelop (달팽이집개발)</p>
 
-<p>Monster Interviewer has no account sign-up. Your game progress is stored on your device and, if you sign in to Google Play Games, also backed up to your Google account storage. Quantities and purchase records of paid currency (Gems) and paid items are stored in a database we keep on Google Firebase (cloud) if you sign in to Play Games. If you use Weekly Ranked, your ranked records, such as scores and rankings, are stored there too. You can delete your data or request deletion as follows.</p>
+<p>Monster Interviewer has no account sign-up. Your game progress is stored on your device and, if you sign in to Google Play Games, also backed up to your Google account storage. Quantities and purchase records of paid currency (Gems) and paid items are stored in a database we keep on Google Firebase (cloud) if you sign in to Play Games. If you use Weekly Ranked, your ranked records, such as scores and rankings, are stored there too. You can delete your data or request deletion as follows. When a verified Endless run makes the world top 10 in Demon Army Survival, other players can see a game-generated alias, results and companions.</p>
 
 <h2>How to delete your data</h2>
 <div class="steps">
@@ -29,16 +47,16 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
   <li><b>Email a deletion request:</b> To ask us to delete other data, send the following to <b><a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a></b>.
     <ul>
       <li>Subject: Monster Interviewer data deletion request</li>
-      <li>Body: the data you want deleted (e.g., usage statistics, inquiry records, paid currency management data, Weekly Ranked data), your Support ID from the Game's settings (and, to delete paid currency management data or Weekly Ranked data, the Wallet ID shown with it), and an email address for our reply</li>
+      <li>Body: the data you want deleted (e.g., usage statistics, inquiry records, paid currency management data, Weekly Ranked and Demon Army Survival data), your Support ID from the Game's settings (and, to delete paid currency management data or Weekly Ranked and Demon Army Survival data, the Wallet ID shown with it), and an email address for our reply</li>
     </ul>
     We will reply with the result <b>within 10 days</b> of receiving your request.</li>
 </ol>
 </div>
 
 <h2>What is deleted and what is kept</h2>
-<table>
+<table class="details" style="--c2: 'Deletion'; --c3: 'Retention'">
   <tr><th>Data</th><th>Deletion</th><th>Retention</th></tr>
-  <tr><td>Game progress (on device)</td><td>Deleted immediately when you uninstall</td><td>Stored only on your device (not on any server of ours; for paid currency and Weekly Ranked records, see below)</td></tr>
+  <tr><td>Game progress (on device)</td><td>Deleted immediately when you uninstall</td><td>Stored only on your device (not on any server of ours; for paid currency and Weekly Ranked and Demon Army Survival records, see below)</td></tr>
   <tr><td>Cloud Save (Play Games backup)</td><td>Delete anytime in the Game's settings</td><td>Until you delete it</td></tr>
   <tr><td>Usage statistics (Firebase Analytics: app instance ID, app usage, device information, approximate region)</td><td>Deleted on request (Support ID required)</td><td>Automatically deleted after 2 months</td></tr>
   <tr><td>Crash logs (Firebase Crashlytics)</td><td>Deleted automatically</td><td>90 days</td></tr>
@@ -48,6 +66,7 @@ a{color:#3d5c7a}table{border-collapse:collapse;width:100%;margin:10px 0;font-siz
   <tr><td>Ad-related data (advertising ID, IP address, device information, etc. — processed by Google AdMob)</td><td>Delete or reset your advertising ID in device settings</td><td>According to Google's Privacy Policy</td></tr>
   <tr><td>Paid currency management data (Firebase: sign-in link, pseudonymous account value, Gem balance, paid item quantities, purchase and usage records)</td><td>Sign-in link deleted on request (Wallet ID required) · remaining paid currency and paid items cannot be restored after deletion</td><td>While you use the Game · purchase and usage records for 5 years (e-commerce law)</td></tr>
   <tr><td>Weekly Ranked data (Firebase: pseudonymous account value, display tag, job rank, attempts, scores, rankings and rewards for each period, ad confirmation records)</td><td>Deleted on request (Wallet ID required) · also removed from the leaderboards and cannot be restored</td><td>1 year if no request (records for each period: from the end of that period; display tag, job rank, etc.: from your last use of Weekly Ranked)</td></tr>
+  <tr><td>Demon Army Survival online data (alias, best result, companions, progress, entries, battle data and ad confirmations)</td><td>Send the Support ID and Wallet ID shown in Settings. We remove the leaderboard entry and associated server records upon verification.</td><td>Until a deletion request or the end of the service. Temporary battle and ad records expire as explained in the Privacy Policy.</td></tr>
 </table>
 
 <p class="meta">For details, see the <a href="../privacy/en.html">Monster Interviewer Privacy Policy</a>. · Contact: <a href="mailto:snailhousendevelop@gmail.com">snailhousendevelop@gmail.com</a> · <a href="tel:+821080179344">+82 10-8017-9344</a></p>
